@@ -1,0 +1,17 @@
+{
+  "name": "llm-structured-outputs-json-schema",
+  "displayName": "Reliable Structured JSON Extraction with Strict Schema Validation (Trích xuất JSON có cấu trúc ổn định với JSON Schema nghiêm ngặt)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-structured-outputs-json-schema",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Reliable Structured JSON Extraction with Strict Schema Validation | Trích xuất JSON có cấu trúc ổn định với JSON Schema nghiêm ngặt - Triển khai trích xuất JSON tất định từ LLM bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-structured-outputs-json-schema (Trích xuất JSON có cấu trúc ổn định với JSON Schema nghiêm ngặt) to my current task",
+    "Validate inputs and checklist for llm-structured-outputs-json-schema"
+  ]
+}
